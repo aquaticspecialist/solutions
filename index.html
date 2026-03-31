@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Your Aquarium Shop</title>
+<style>
+  /* Reset & Base */
+  * { margin:0; padding:0; box-sizing:border-box; font-family:'Segoe UI', sans-serif; }
+  body { line-height:1.6; color:#222; background:#f9f9f9; }
+  a { text-decoration:none; color:inherit; }
+
+  /* Container */
+  .container { width:90%; max-width:1200px; margin:0 auto; }
+
+  /* Header */
+  header { background:#0a4a7c; color:#fff; padding:60px 0; text-align:center; }
+  header h1 { font-size:3rem; margin-bottom:10px; }
+  header p { font-size:1.2rem; max-width:700px; margin:0 auto; }
+
+  /* Section */
+  section { padding:60px 0; }
+  section h2 { font-size:2rem; text-align:center; margin-bottom:40px; color:#0a4a7c; }
+
+  /* About */
+  .about { text-align:center; max-width:900px; margin:0 auto; font-size:1.1rem; }
+
+  /* Products / Services */
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:30px; }
+  .card { background:#fff; padding:20px; border-radius:12px; box-shadow:0 4px 15px rgba(0,0,0,0.1); transition:transform 0.3s; }
+  .card:hover { transform:translateY(-5px); }
+  .card img { width:100%; border-radius:12px; margin-bottom:15px; }
+  .card h3 { color:#0a4a7c; margin-bottom:10px; }
+
+  /* Gallery */
+  .gallery { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:15px; }
+  .gallery img { width:100%; border-radius:10px; }
+
+  /* Contact */
+  .contact { text-align:center; }
+  .contact a { display:inline-block; margin:10px; padding:12px 25px; background:#0a4a7c; color:#fff; border-radius:8px; transition:0.3s; }
+  .contact a:hover { background:#08335a; }
+
+  /* Footer */
+  footer { background:#222; color:#fff; text-align:center; padding:30px 0; font-size:0.9rem; }
+</style>
+</head>
+<body>
+
+<!-- Header -->
+<header>
+  <h1>Your Aquarium Shop</h1>
+  <p>A professional aquatic specialist offering premium marine fish, corals, and freshwater species, along with complete aquarium solutions. 我们是一家专业水族专门店，提供高品质海水鱼、珊瑚及淡水鱼，同时提供完整的水族解决方案。</p>
+</header>
+
+<!-- About -->
+<section id="about">
+  <h2>About Us / 关于我们</h2>
+  <div class="about">
+    <p>We provide high-quality livestock, advanced filtration systems, and sustainable aquarium practices. Our services include custom aquarium design, setup, and maintenance for homes, offices, and commercial spaces. Whether you are starting your first tank or upgrading to a high-end system, we deliver reliable and long-term results. 欢迎到店咨询或联系我们获取专业建议。</p>
+  </div>
+</section>
+
+<!-- Products / Services -->
+<section id="services">
+  <h2>Products & Services / 产品与服务</h2>
+  <div class="container grid">
+    <div class="card">
+      <img src="https://via.placeholder.com/400x250.png?text=Marine+Fish" alt="Marine Fish">
+      <h3>Marine Fish / 海水鱼</h3>
+      <p>High-quality marine fish carefully selected for beginners and hobbyists alike.</p>
+    </div>
+    <div class="card">
+      <img src="https://via.placeholder.com/400x250.png?text=Corals" alt="Corals">
+      <h3>Corals / 珊瑚</h3>
+      <p>Beautiful corals to add life and color to your aquarium setup.</p>
+    </div>
+    <div class="card">
+      <img src="https://via.placeholder.com/400x250.png?text=Freshwater+Fish" alt="Freshwater Fish">
+      <h3>Freshwater Fish / 淡水鱼</h3>
+      <p>Variety of freshwater species suitable for all aquarium enthusiasts.</p>
+    </div>
+    <div class="card">
+      <img src="https://via.placeholder.com/400x250.png?text=Aquarium+Service" alt="Aquarium Service">
+      <h3>Aquarium Service / 水族服务</h3>
+      <p>Professional setup, maintenance, and custom aquarium solutions.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Gallery -->
+<section id="gallery">
+  <h2>Gallery / 展示</h2>
+  <div class="container gallery">
+    <img src="https://via.placeholder.com/300x200.png?text=Tank+1" alt="Tank 1">
+    <img src="https://via.placeholder.com/300x200.png?text=Tank+2" alt="Tank 2">
+    <img src="https://via.placeholder.com/300x200.png?text=Tank+3" alt="Tank 3">
+    <img src="https://via.placeholder.com/300x200.png?text=Tank+4" alt="Tank 4">
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+  <h2>Contact Us / 联系我们</h2>
+  <div class="contact">
+    <a href="https://wa.me/60123456789" target="_blank">WhatsApp</a>
+    <a href="mailto:your@email.com">Email</a>
+    <a href="https://goo.gl/maps/yourmap" target="_blank">Find Us</a>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  &copy; 2026 Your Aquarium Shop. All rights reserved.
+</footer>
+
+</body>
+</html>
